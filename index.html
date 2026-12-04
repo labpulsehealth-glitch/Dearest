@@ -5,115 +5,174 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DEAREST — Your Soft Life</title>
 <style>
-  *{box-sizing:border-box;font-family:Georgia, 'Times New Roman', serif}
-  body{margin:0;background:#FFF8F0;color:#4A2C2A}
-  .top{padding:22px 18px 10px;text-align:center}
-  .mirror{width:110px;height:140px;border:4px solid #D4A95C;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;background:#F7D6D0;position:relative;box-shadow:0 10px 30px rgba(212,169,92,.25)}
-  .mirror:before{content:"🎀";position:absolute;top:-18px;font-size:28px}
-  .mirror b{font-size:19px;letter-spacing:1px}
-  .mirror span{display:block;font-size:9px;letter-spacing:3px;margin-top:4px;color:#4A2C2A}
-  h1{font-size:28px;margin:14px 0 4px}
-  .sub{color:#8a6a66;font-size:14px;margin:0}
-  .pill{display:inline-block;background:#F7D6D0;padding:6px 12px;border-radius:999px;font-size:12px;margin-top:10px}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
-  .card{background:white;border-radius:22px;padding:18px 14px;text-align:left;cursor:pointer;border:1px solid #F7D6D0;box-shadow:0 4px 16px rgba(0,0,0,.04)}
-  .card:hover{transform:translateY(-2px)}
-  .card .emoji{font-size:28px}
-  .card h3{margin:8px 0 4px;font-size:16px}
-  .card p{margin:0;font-size:12px;color:#8a6a66;line-height:1.4}
-  .section{display:none;padding:0 16px 24px}
-  .section.active{display:block}
-  .box{background:white;border-radius:22px;padding:18px;border:1px solid #F7D6D0}
-  input,textarea{width:100%;padding:12px;border-radius:14px;border:1px solid #E8D5CF;margin:8px 0;outline:none;font-size:14px;background:#FFF8F0}
-  button{width:100%;padding:13px;border:none;border-radius:999px;background:#4A2C2A;color:white;font-weight:bold;cursor:pointer;font-size:14px}
-  button.gold{background:#D4A95C;color:#4A2C2A}
-  button.sage{background:#A8B8A0;color:white}
-  .back{background:none;color:#4A2C2A;width:auto;padding:0;text-align:left;font-size:13px}
-  .vision-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
-  .vision-grid div{border-radius:14px;overflow:hidden;height:90px;display:flex;align-items:center;justify-content:center;font-size:22px;background:#F7D6D0}
-  .streak-big{font-size:52px;text-align:center;margin:6px 0}
-  .shop-item{display:flex;gap:10px;background:#FFF8F0;padding:10px;border-radius:16px;margin:8px 0;align-items:center}
-  .shop-item div{width:52px;height:52px;border-radius:12px;background:#F7D6D0;display:flex;align-items:center;justify-content:center;font-size:24px}
-  .small{font-size:12px;color:#8a6a66}
+*{box-sizing:border-box;font-family:Georgia,serif}
+body{margin:0;background:#FFF8F0;color:#4A2C2A;background-image:radial-gradient(#F7D6D0 1.5px, transparent 1.5px);background-size:22px 22px}
+.top{padding:26px 16px 8px;text-align:center}
+.mirror{width:130px;height:165px;border:5px solid #D4A95C;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;background:#F7D6D0;position:relative;box-shadow:0 12px 30px rgba(212,169,92,.35)}
+.mirror:before{content:"🎀";position:absolute;top:-20px;font-size:32px}
+.mirror b{font-size:22px}
+.mirror span{display:block;font-size:10px;letter-spacing:3px;margin-top:4px}
+h1{font-size:32px;margin:16px 0 4px}
+.sub{color:#8a6a66;font-size:15px;margin:0}
+.pill{display:inline-block;background:#F7D6D0;padding:8px 16px;border-radius:999px;font-size:13px;margin-top:12px;border:1px dashed #D4A95C}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px}
+.card{background:white;border-radius:26px;padding:22px 16px;cursor:pointer;border:2px solid #F7D6D0;box-shadow:0 8px 20px rgba(74,44,42,.08);min-height:170px}
+.card .emoji{font-size:36px}
+.card h3{margin:10px 0 6px;font-size:19px;line-height:1.2}
+.card p{margin:0;font-size:13.5px;color:#8a6a66;line-height:1.5}
+.section{display:none;padding:0 16px 30px}
+.section.active{display:block}
+.box{background:white;border-radius:26px;padding:22px;border:2px solid #F7D6D0;box-shadow:0 8px 20px rgba(74,44,42,.06)}
+input,textarea,select{width:100%;padding:14px;border-radius:16px;border:1.5px solid #E8D5CF;margin:10px 0;outline:none;font-size:15px;background:#FFF8F0;color:#4A2C2A}
+button{width:100%;padding:15px;border:none;border-radius:999px;background:#4A2C2A;color:white;font-weight:bold;cursor:pointer;font-size:15px}
+button:disabled{opacity:.45;cursor:not-allowed}
+button.gold{background:#D4A95C;color:#4A2C2A}
+button.sage{background:#A8B8A0;color:white}
+.back{background:none;color:#4A2C2A;width:auto;padding:0;text-align:left;font-size:14px;margin-bottom:10px}
+.small{font-size:13px;color:#8a6a66;line-height:1.5}
+.dream-card{background:#FFF8F0;border:2px solid #F7D6D0;border-radius:20px;padding:16px;cursor:pointer;margin-top:12px}
+.dream-card b{font-size:17px;line-height:1.4;display:block}
+.dream-card span{font-size:26px}
+.streak-big{font-size:64px;text-align:center;margin:8px 0}
+.timer{background:#FFF8F0;border:1px dashed #D4A95C;padding:12px;border-radius:16px;text-align:center;margin-top:10px;font-size:14px}
+.playlist{background:#FFF8F0;border-radius:18px;padding:14px;margin-top:12px}
+.playlist a{display:block;background:white;padding:10px;border-radius:12px;margin-top:8px;text-decoration:none;color:#4A2C2A;font-size:14px;border:1px solid #F7D6D0}
+.moment-card{background:#FFF8F0;border-radius:18px;padding:14px;margin-top:12px}
+.moment-card img{width:100%;border-radius:14px;margin-top:8px;max-height:280px;object-fit:cover}
+.shop-grid{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.shop-item{display:flex;gap:12px;background:#FFF8F0;padding:14px;border-radius:18px;align-items:center;border:1px solid #F7D6D0}
+.shop-item .icon{width:64px;height:64px;min-width:64px;border-radius:16px;background:#F7D6D0;display:flex;align-items:center;justify-content:center;font-size:28px}
+.shop-item .info{flex:1}
+.shop-item .info b{font-size:15px;display:block;line-height:1.3}
+.shop-item .price{font-weight:bold;font-size:16px;white-space:nowrap}
+.modal{position:fixed;inset:0;background:rgba(74,44,42,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}
+.modal.open{display:flex}
+.modal-inner{background:#FFF8F0;border-radius:26px;padding:26px;width:100%;max-width:380px;text-align:center;border:3px solid #F7D6D0}
 </style>
 </head>
 <body>
 
 <div class="top" id="homeTop">
   <div class="mirror"><div><b>dearest</b><span>SOFT LIFE</span></div></div>
-  <h1>Hello, dearest.</h1>
+  <h1>Hello, dearest. 🎀</h1>
   <p class="sub">Dream it. Do it. Prove it. Sell it.</p>
-  <div class="pill">✨ Today is a soft day to start</div>
+  <div class="pill">✨ Today is a soft day to start • 🌸 You are doing amazing</div>
 </div>
 
-<!-- HOME GRID -->
 <div class="grid" id="homeGrid">
-  <div class="card" onclick="openSec('vision')"><div class="emoji">✨</div><h3>My Vision Board</h3><p>Pin your dream life. Save it as wallpaper.</p><p style="margin-top:8px"><b>Open →</b></p></div>
-  <div class="card" onclick="openSec('streak')"><div class="emoji">🔥</div><h3>My Streak</h3><p>1 soft habit daily. Don't break the flame.</p><p style="margin-top:8px"><b id="streakPreview">0 day streak →</b></p></div>
-  <div class="card" onclick="openSec('real')"><div class="emoji">📸</div><h3>Real Moment</h3><p>Show your real soft moment today. No filter.</p><p style="margin-top:8px"><b>Post →</b></p></div>
-  <div class="card" onclick="openSec('shop')"><div class="emoji">🎨</div><h3>Make & Sell</h3><p>Design templates. Sell for ₦1,000 - ₦2,000.</p><p style="margin-top:8px"><b>Shop →</b></p></div>
+  <div class="card" onclick="openSec('vision')"><div class="emoji">✨</div><h3>My Vision Board</h3><p>Pin your dream life. Tap a dream to see it big.</p><p style="margin-top:10px"><b>Open →</b></p></div>
+  <div class="card" onclick="openSec('streak')"><div class="emoji">🔥</div><h3>My Streak</h3><p>1 soft habit daily. Locks till tomorrow.</p><p style="margin-top:10px"><b id="streakPreview">0 day streak →</b></p></div>
+  <div class="card" onclick="openSec('real')"><div class="emoji">📸</div><h3>Real Moment</h3><p>Upload your real photo today. No filter.</p><p style="margin-top:10px"><b>Post →</b></p></div>
+  <div class="card" onclick="openSec('shop')"><div class="emoji">🎨</div><h3>Make & Sell</h3><p>Design templates. Sell for ₦1,000 - ₦2,000.</p><p style="margin-top:10px"><b>Shop →</b></p></div>
 </div>
 
 <!-- VISION -->
 <div class="section" id="vision">
-  <button class="back" onclick="goHome()">← Back</button>
-  <div class="box"><h2>✨ My Vision Board</h2><p class="small">Type a dream, tap Add. Tap a dream to make it your wallpaper vibe.</p>
-  <input id="dreamInput" placeholder="e.g. My dream room, A+ in all subjects, My own business">
-  <button onclick="addDream()">Add To My Board</button>
-  <div class="vision-grid" id="visionGrid"></div>
-  <p class="small" id="visionCount"></p></div>
+  <button class="back" onclick="goHome()">← Back to Home</button>
+  <div class="box"><h2>✨ My Vision Board</h2><p class="small">Type your dream — it will show as a big card with your words. Tap any card to open it big.</p>
+  <input id="dreamInput" placeholder="e.g. My dream room with pink lights">
+  <button onclick="addDream()">Add To My Board 💗</button>
+  <div id="visionList"></div></div>
 </div>
 
 <!-- STREAK -->
 <div class="section" id="streak">
-  <button class="back" onclick="goHome()">← Back</button>
-  <div class="box"><h2>🔥 My Streak</h2><p class="small">Did you do your 1 soft habit today?</p>
+  <button class="back" onclick="goHome()">← Back to Home</button>
+  <div class="box"><h2>🔥 My Streak</h2><p class="small">Duolingo style: You can only check in ONCE per day. After that it locks till tomorrow.</p>
   <div class="streak-big" id="streakBig">🔥 0</div><p style="text-align:center"><b id="streakText">Start today, dearest.</b></p>
-  <p class="small">Your habit:</p><input id="habitInput" placeholder="e.g. Drink water, Read 1 page, Journal">
-  <button class="sage" onclick="checkIn()">✓ I Did It Today</button>
-  <button class="gold" style="margin-top:8px" onclick="unlockPlaylist()">🎵 Unlock My Playlist</button>
-  <p class="small" id="playlistMsg"></p></div>
+  <input id="habitInput" placeholder="Your habit: e.g. Drink water, Journal">
+  <button class="sage" id="checkBtn" onclick="checkIn()">✓ I Did It Today</button>
+  <div class="timer" id="timerBox">⏰ Next check-in unlocks tomorrow</div>
+  <h3 style="margin-top:18px">🎵 My Playlists</h3><p class="small">Your streak unlocks REAL playlists:</p>
+  <div id="playlistArea"></div></div>
 </div>
 
-<!-- REAL MOMENT -->
+<!-- REAL -->
 <div class="section" id="real">
-  <button class="back" onclick="goHome()">← Back</button>
-  <div class="box"><h2>📸 Real Moment</h2><p class="small">6pm check: Show your real soft moment. No filter needed.</p>
-  <textarea id="momentInput" placeholder="What was your soft moment today? e.g. I made tea and sat by my window..."></textarea>
-  <button onclick="postMoment()">Post My Real Moment</button>
+  <button class="back" onclick="goHome()">← Back to Home</button>
+  <div class="box"><h2>📸 Real Moment</h2><p class="small">Upload a real photo + write your moment. No filter needed.</p>
+  <textarea id="momentInput" placeholder="What was your soft moment today?"></textarea>
+  <label class="small"><b>📷 Choose a photo:</b></label>
+  <input type="file" id="momentPhoto" accept="image/*">
+  <img id="photoPreview" style="display:none;width:100%;border-radius:14px;margin-top:8px;max-height:240px;object-fit:cover">
+  <button onclick="postMoment()">Post My Real Moment 📸</button>
   <div id="momentList"></div></div>
 </div>
 
 <!-- SHOP -->
 <div class="section" id="shop">
-  <button class="back" onclick="goHome()">← Back</button>
-  <div class="box"><h2>🎨 Make & Sell</h2><p class="small">Your Design Studio + Shop. Buy templates or sell yours.</p>
-  <div class="shop-item"><div>🌸</div><div><b>Soft Girl Wallpaper Pack</b><br><span class="small">10 wallpapers • By DEAREST</span></div><b>₦1,000</b></div>
-  <div class="shop-item"><div>📓</div><div><b>7-Day Soft Planner</b><br><span class="small">Printable • Bestseller</span></div><b>₦1,500</b></div>
-  <div class="shop-item"><div>🧸</div><div><b>Vision Board Template</b><br><span class="small">Canva-ready</span></div><b>₦2,000</b></div>
-  <input id="sellInput" placeholder="What do you want to sell? e.g. My study template">
+  <button class="back" onclick="goHome()">← Back to Home</button>
+  <div class="box"><h2>🎨 Make & Sell</h2><p class="small">Your Design Studio + Shop. Everything is now neatly arranged.</p>
+  <div class="shop-grid">
+    <div class="shop-item"><div class="icon">🌸</div><div class="info"><b>Soft Girl Wallpaper Pack</b><span class="small">10 wallpapers • By DEAREST</span></div><div class="price">₦1,000</div></div>
+    <div class="shop-item"><div class="icon">📓</div><div class="info"><b>7-Day Soft Planner</b><span class="small">Printable • Bestseller</span></div><div class="price">₦1,500</div></div>
+    <div class="shop-item"><div class="icon">🧸</div><div class="info"><b>Vision Board Template</b><span class="small">Canva-ready</span></div><div class="price">₦2,000</div></div>
+    <div id="myShopList"></div>
+  </div>
+  <input id="sellInput" placeholder="What do you want to sell?">
+  <input id="sellPrice" placeholder="Price e.g. 1500" type="number">
   <button class="gold" onclick="sellItem()">+ List My Item For Sale</button>
   <p class="small" id="sellMsg"></p></div>
 </div>
 
+<!-- MODAL FOR VISION -->
+<div class="modal" id="dreamModal" onclick="if(event.target==this) closeModal()"><div class="modal-inner"><div style="font-size:40px">🎀</div><h2 id="modalDreamText"></h2><p class="small">This is your dream, dearest. Keep looking at it every day.</p><button onclick="closeModal()">Close 💗</button><button style="background:#ffeded;color:#4A2C2A;margin-top:8px" onclick="deleteDream()">🗑 Delete This Dream</button></div></div>
+
 <script>
-let dreams = JSON.parse(localStorage.getItem('dearest_dreams')||'[]');
-let streak = parseInt(localStorage.getItem('dearest_streak')||'0');
-let moments = JSON.parse(localStorage.getItem('dearest_moments')||'[]');
-let emojis = ['🌸','✨','🎀','🧸','🌷','💗','🍵','📖'];
+let dreams = JSON.parse(localStorage.getItem('dearest_dreams_v2')||'[]');
+let streak = parseInt(localStorage.getItem('dearest_streak_v2')||'0');
+let lastDate = localStorage.getItem('dearest_lastDate')||'';
+let moments = JSON.parse(localStorage.getItem('dearest_moments_v2')||'[]');
+let myItems = JSON.parse(localStorage.getItem('dearest_shop_v2')||'[]');
+let currentDreamIndex = -1;
+let tempPhoto = '';
+
+function todayStr(){ return new Date().toDateString(); }
 function openSec(id){ document.getElementById('homeGrid').style.display='none'; document.getElementById('homeTop').style.display='none'; document.querySelectorAll('.section').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); renderAll(); }
 function goHome(){ document.querySelectorAll('.section').forEach(s=>s.classList.remove('active')); document.getElementById('homeGrid').style.display='grid'; document.getElementById('homeTop').style.display='block'; renderAll(); }
-function addDream(){ let v=document.getElementById('dreamInput').value.trim(); if(!v) return alert('Type your dream first, dearest'); dreams.push(v); localStorage.setItem('dearest_dreams',JSON.stringify(dreams)); document.getElementById('dreamInput').value=''; renderAll(); }
-function checkIn(){ let h=document.getElementById('habitInput').value.trim()||'my soft habit'; streak++; localStorage.setItem('dearest_streak',streak); document.getElementById('streakText').innerText='You did "'+h+'" today. Proud of you.'; renderAll(); }
-function unlockPlaylist(){ let msg = streak>=7 ? '🎵 Unlocked: MAIN CHARACTER playlist — you earned it!' : streak>=3 ? '🎵 Unlocked: SOFT MORNING playlist — keep going to 7 days!' : '🔒 Keep your streak to 3 days to unlock your first playlist. You are at '+streak+' days.'; document.getElementById('playlistMsg').innerText=msg; }
-function postMoment(){ let v=document.getElementById('momentInput').value.trim(); if(!v) return alert('Tell us your moment'); moments.unshift(v); localStorage.setItem('dearest_moments',JSON.stringify(moments)); document.getElementById('momentInput').value=''; renderAll(); }
-function sellItem(){ let v=document.getElementById('sellInput').value.trim(); if(!v) return alert('What do you want to sell?'); document.getElementById('sellMsg').innerText='✅ Listed! "'+v+'" is now in the shop. You will get ₦ when someone buys it.'; document.getElementById('sellInput').value=''; }
+function addDream(){ let v=document.getElementById('dreamInput').value.trim(); if(!v) return alert('Type your dream first, dearest'); dreams.unshift(v); localStorage.setItem('dearest_dreams_v2',JSON.stringify(dreams)); document.getElementById('dreamInput').value=''; renderAll(); }
+function openDream(i){ currentDreamIndex=i; document.getElementById('modalDreamText').innerText=dreams[i]; document.getElementById('dreamModal').classList.add('open'); }
+function closeModal(){ document.getElementById('dreamModal').classList.remove('open'); }
+function deleteDream(){ if(currentDreamIndex>=0){ dreams.splice(currentDreamIndex,1); localStorage.setItem('dearest_dreams_v2',JSON.stringify(dreams)); closeModal(); renderAll(); } }
+function checkIn(){
+  if(lastDate===todayStr()) return alert('Already checked in today! Come back tomorrow, dearest. Your timer is counting.');
+  let h=document.getElementById('habitInput').value.trim()||'my soft habit';
+  streak++; lastDate=todayStr();
+  localStorage.setItem('dearest_streak_v2',streak); localStorage.setItem('dearest_lastDate',lastDate);
+  document.getElementById('streakText').innerText='You did "'+h+'" today. Proud of you.';
+  renderAll();
+}
+function postMoment(){ let v=document.getElementById('momentInput').value.trim(); if(!v && !tempPhoto) return alert('Write your moment or add a photo'); moments.unshift({text:v, photo:tempPhoto, time:new Date().toLocaleDateString()}); localStorage.setItem('dearest_moments_v2',JSON.stringify(moments)); document.getElementById('momentInput').value=''; tempPhoto=''; document.getElementById('photoPreview').style.display='none'; renderAll(); }
+function sellItem(){ let v=document.getElementById('sellInput').value.trim(); let p=document.getElementById('sellPrice').value.trim()||'1000'; if(!v) return alert('What do you want to sell?'); myItems.unshift({name:v, price:p}); localStorage.setItem('dearest_shop_v2',JSON.stringify(myItems)); document.getElementById('sellMsg').innerText='✅ Listed! "'+v+'" for ₦'+p+' is now in the shop.'; document.getElementById('sellInput').value=''; document.getElementById('sellPrice').value=''; renderAll(); }
+document.getElementById('momentPhoto').addEventListener('change', function(e){ let f=e.target.files[0]; if(!f) return; let r=new FileReader(); r.onload=function(ev){ tempPhoto=ev.target.result; let img=document.getElementById('photoPreview'); img.src=tempPhoto; img.style.display='block'; }; r.readAsDataURL(f); });
+function updateTimer(){
+  let now=new Date(); let midnight=new Date(); midnight.setHours(24,0,0,0); let diff=midnight-now;
+  let h=Math.floor(diff/3600000), m=Math.floor((diff%3600000)/60000), s=Math.floor((diff%60000)/1000);
+  let locked = lastDate===todayStr();
+  document.getElementById('timerBox').innerText = locked ? '🔒 Locked till tomorrow • Unlocks in '+h+'h '+m+'m '+s+'s' : '✅ Unlocked! You can check in today.';
+  document.getElementById('checkBtn').disabled = locked;
+  document.getElementById('checkBtn').innerText = locked ? '✓ Already Done Today — Locked 🔒' : '✓ I Did It Today';
+}
+setInterval(updateTimer,1000);
 function renderAll(){
   document.getElementById('streakPreview').innerText = streak+' day streak →';
   document.getElementById('streakBig').innerText = '🔥 '+streak;
-  document.getElementById('visionGrid').innerHTML = dreams.map((d,i)=>'<div title="'+d+'">'+emojis[i%emojis.length]+'</div>').join('') || '<p class="small">No dreams yet. Add your first one.</p>';
-  document.getElementById('visionCount').innerText = dreams.length ? 'You have '+dreams.length+' dreams pinned. Tap Add to add more.' : '';
-  document.getElementById('momentList').innerHTML = moments.map(m=>'<div style="background:#FFF8F0;padding:12px;border-radius:14px;margin-top:10px;font-size:13px">📸 '+m+'</div>').join('');
+  // vision
+  document.getElementById('visionList').innerHTML = dreams.length ? dreams.map((d,i)=>'<div class="dream-card" onclick="openDream('+i+')"><span>✨</span><b>'+d+'</b><span class="small">Tap to open big • '+d.length+' letters of dream</span></div>').join('') : '<p class="small">No dreams yet. Add your first one above.</p>';
+  // playlist - REAL
+  let p='';
+  if(streak>=3) p+='<div class="playlist"><b>🎵 SOFT MORNING — Unlocked (3 days)</b><a href="https://www.youtube.com/results?search_query=soft+morning+playlist" target="_blank">▶ Play Soft Morning on YouTube</a><a href="https://open.spotify.com/search/soft%20morning" target="_blank">▶ Open on Spotify</a></div>';
+  else p+='<div class="playlist"><b>🔒 SOFT MORNING — Locked</b><span class="small">Need 3-day streak. You have '+streak+' days.</span></div>';
+  if(streak>=7) p+='<div class="playlist"><b>🎵 MAIN CHARACTER — Unlocked (7 days)</b><a href="https://www.youtube.com/results?search_query=main+character+playlist" target="_blank">▶ Play Main Character on YouTube</a><a href="https://open.spotify.com/search/main%20character" target="_blank">▶ Open on Spotify</a></div>';
+  else p+='<div class="playlist"><b>🔒 MAIN CHARACTER — Locked</b><span class="small">Need 7-day streak. You have '+streak+' days.</span></div>';
+  if(streak>=21) p+='<div class="playlist"><b>🎵 THAT GIRL — Unlocked (21 days)</b><a href="https://www.youtube.com/results?search_query=that+girl+playlist" target="_blank">▶ Play That Girl on YouTube</a></div>';
+  else p+='<div class="playlist"><b>🔒 THAT GIRL — Locked</b><span class="small">Need 21-day streak. You have '+streak+' days.</span></div>';
+  document.getElementById('playlistArea').innerHTML=p;
+  // moments
+  document.getElementById('momentList').innerHTML = moments.map(m=>'<div class="moment-card"><b>📸 '+m.time+'</b><div>'+(m.text||'')+'</div>'+(m.photo?'<img src="'+m.photo+'">':'')+'</div>').join('');
+  // shop my items
+  document.getElementById('myShopList').innerHTML = myItems.map(it=>'<div class="shop-item"><div class="icon">💗</div><div class="info"><b>'+it.name+'</b><span class="small">By You • Just listed</span></div><div class="price">₦'+it.price+'</div></div>').join('');
+  updateTimer();
 }
 renderAll();
 </script>
