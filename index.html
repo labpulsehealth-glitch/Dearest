@@ -3,189 +3,146 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DEAREST — Your Soft Life</title>
+<title>DEAREST — Neo-Brutalism</title>
 <style>
-*{box-sizing:border-box;font-family:Georgia,serif}
-body{margin:0;background:#FFF8F0;color:#4A2C2A;background-image:radial-gradient(#F7D6D0 1.5px, transparent 1.5px);background-size:22px 22px}
-.top{padding:26px 16px 8px;text-align:center}
-/* NEWISM LOGO - Glass + 3D */
-.mirror{width:140px;height:175px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;position:relative;
-background:linear-gradient(145deg,#FFE8E3,#F7D6D0,#FFC9C9);
-box-shadow: 12px 12px 24px #e8c5c0, -8px -8px 20px #ffffff, inset 2px 2px 8px rgba(255,255,255,.9);
-border:2px solid rgba(255,255,255,.8)}
-.mirror:before{content:"🎀";position:absolute;top:-16px;font-size:34px;filter:drop-shadow(0 4px 6px rgba(0,0,0,.15))}
-.mirror b{font-size:23px;background:linear-gradient(90deg,#4A2C2A,#9A5A5A);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.mirror span{display:block;font-size:10px;letter-spacing:3px;margin-top:4px;color:#4A2C2A}
-.mirror small{display:block;font-size:18px;margin-top:2px}
-h1{font-size:32px;margin:16px 0 4px}
-.sub{color:#8a6a66;font-size:15px;margin:0}
-.pill{display:inline-block;background:#F7D6D0;padding:8px 16px;border-radius:999px;font-size:13px;margin-top:12px;border:1px dashed #D4A95C}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:18px}
-.card{background:white;border-radius:26px;padding:22px 16px;cursor:pointer;border:2px solid #F7D6D0;box-shadow:0 8px 20px rgba(74,44,42,.08);min-height:170px}
+*{box-sizing:border-box;font-family:Arial, Helvetica, sans-serif}
+body{margin:0;background:#FFF6E9;color:#000}
+.top{padding:26px 16px 10px;text-align:center;background:#FF90E8;border-bottom:4px solid #000}
+.logo-box{background:#fff;border:4px solid #000;box-shadow:8px 8px 0 #000;display:inline-block;padding:14px 22px;border-radius:0;transform:rotate(-2deg)}
+.logo-box b{font-size:28px;letter-spacing:-1px}
+.logo-box span{display:block;font-size:11px;letter-spacing:4px;font-weight:bold}
+h1{font-size:34px;margin:16px 0 4px;line-height:1}
+.sub{font-weight:bold;font-size:15px}
+.pill{display:inline-block;background:#FFC900;border:3px solid #000;box-shadow:4px 4px 0 #000;padding:8px 14px;font-weight:bold;font-size:13px;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:18px}
+.card{border:4px solid #000;box-shadow:6px 6px 0 #000;padding:20px 14px;cursor:pointer;min-height:175px}
+.card:nth-child(1){background:#FF90E8}
+.card:nth-child(2){background:#FFC900}
+.card:nth-child(3){background:#B6F09C}
+.card:nth-child(4){background:#A7E8FF}
+.card:active{transform:translate(4px,4px);box-shadow:2px 2px 0 #000}
 .card .emoji{font-size:36px}
-.card h3{margin:10px 0 6px;font-size:19px}
-.card p{margin:0;font-size:13.5px;color:#8a6a66;line-height:1.5}
+.card h3{margin:10px 0 6px;font-size:20px;line-height:1}
+.card p{margin:0;font-size:13px;line-height:1.4;font-weight:600}
 .section{display:none;padding:0 16px 30px}
 .section.active{display:block}
-.box{background:white;border-radius:26px;padding:22px;border:2px solid #F7D6D0}
-input,textarea,select{width:100%;padding:14px;border-radius:16px;border:1.5px solid #E8D5CF;margin:10px 0;outline:none;font-size:15px;background:#FFF8F0;color:#4A2C2A}
-button{width:100%;padding:15px;border:none;border-radius:999px;background:#4A2C2A;color:white;font-weight:bold;cursor:pointer;font-size:15px}
-button:disabled{opacity:.45}
-button.gold{background:#D4A95C;color:#4A2C2A}
-button.sage{background:#A8B8A0;color:white}
-button.pink{background:#F7D6D0;color:#4A2C2A}
-.back{background:none;color:#4A2C2A;width:auto;padding:0;text-align:left;font-size:14px;margin-bottom:10px}
-.small{font-size:13px;color:#8a6a66;line-height:1.5}
-/* VISION INSPIRING */
-.inspire-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.inspire-card{border-radius:18px;overflow:hidden;position:relative;height:150px;cursor:pointer}
+.box{background:white;border:4px solid #000;box-shadow:6px 6px 0 #000;padding:20px;margin-top:16px}
+input,textarea{width:100%;padding:14px;border:3px solid #000;margin:10px 0;outline:none;font-size:15px;background:#FFF6E9;font-weight:600}
+button{width:100%;padding:15px;border:3px solid #000;box-shadow:4px 4px 0 #000;background:#000;color:white;font-weight:900;cursor:pointer;font-size:15px}
+button:active{transform:translate(2px,2px);box-shadow:2px 2px 0 #000}
+button.gold{background:#FFC900;color:#000}
+button.green{background:#B6F09C;color:#000}
+button.pink{background:#FF90E8;color:#000}
+.back{background:none;border:none;box-shadow:none;color:#000;width:auto;padding:0;text-align:left;font-size:14px;font-weight:900}
+.small{font-size:13px;line-height:1.5;font-weight:600}
+.inspire-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.inspire-card{border:3px solid #000;box-shadow:4px 4px 0 #000;overflow:hidden;position:relative;height:150px;cursor:pointer;background:white}
 .inspire-card img{width:100%;height:100%;object-fit:cover}
-.inspire-card div{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(74,44,42,.85));color:white;padding:20px 10px 10px;font-size:13px;font-weight:bold}
-.dream-card{background:#FFF8F0;border:2px solid #F7D6D0;border-radius:20px;padding:16px;cursor:pointer;margin-top:12px}
-.dream-card b{font-size:17px;display:block}
+.inspire-card div{position:absolute;bottom:0;left:0;right:0;background:#FFC900;border-top:3px solid #000;padding:8px;font-size:13px;font-weight:900}
+.dream-card{background:#FFF6E9;border:3px solid #000;box-shadow:4px 4px 0 #000;padding:14px;margin-top:12px;cursor:pointer}
 .streak-big{font-size:64px;text-align:center;margin:8px 0}
-.timer{background:#FFF8F0;border:1px dashed #D4A95C;padding:12px;border-radius:16px;text-align:center;margin-top:10px;font-size:14px}
-.playlist{background:#FFF8F0;border-radius:18px;padding:14px;margin-top:12px}
-.playlist a{display:block;background:white;padding:10px;border-radius:12px;margin-top:8px;text-decoration:none;color:#4A2C2A;font-size:14px;border:1px solid #F7D6D0}
-.moment-card{background:#FFF8F0;border-radius:18px;padding:14px;margin-top:12px}
-.moment-card img{width:100%;border-radius:14px;margin-top:8px;max-height:280px;object-fit:cover}
-.shop-item{display:flex;gap:12px;background:#FFF8F0;padding:14px;border-radius:18px;align-items:center;border:1px solid #F7D6D0;margin-top:12px;cursor:pointer}
-.shop-item .icon{width:64px;height:64px;min-width:64px;border-radius:16px;overflow:hidden;background:#F7D6D0;display:flex;align-items:center;justify-content:center;font-size:28px}
+.timer{background:#FFC900;border:3px solid #000;padding:12px;text-align:center;margin-top:10px;font-weight:900}
+.playlist{background:#FFF6E9;border:3px solid #000;padding:14px;margin-top:12px}
+.playlist a{display:block;background:white;border:2px solid #000;padding:10px;margin-top:8px;text-decoration:none;color:#000;font-weight:800}
+.moment-card{background:#FFF6E9;border:3px solid #000;padding:14px;margin-top:12px}
+.moment-card img{width:100%;border:3px solid #000;margin-top:8px;max-height:280px;object-fit:cover}
+.shop-item{display:flex;gap:12px;background:#FFF6E9;border:3px solid #000;box-shadow:4px 4px 0 #000;padding:12px;align-items:center;margin-top:12px;cursor:pointer}
+.shop-item .icon{width:64px;height:64px;min-width:64px;border:3px solid #000;background:#FF90E8;display:flex;align-items:center;justify-content:center;font-size:28px;overflow:hidden}
 .shop-item .icon img{width:100%;height:100%;object-fit:cover}
 .shop-item .info{flex:1}
 .shop-item .info b{font-size:15px;display:block}
-.shop-item .price{font-weight:bold;font-size:16px;white-space:nowrap}
-.modal{position:fixed;inset:0;background:rgba(74,44,42,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}
+.shop-item .price{font-weight:900;font-size:16px;background:#FFC900;border:2px solid #000;padding:4px 8px}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:20px;z-index:99}
 .modal.open{display:flex}
-.modal-inner{background:#FFF8F0;border-radius:26px;padding:24px;width:100%;max-width:400px;max-height:85vh;overflow:auto;text-align:center;border:3px solid #F7D6D0}
-.modal-inner img{width:100%;border-radius:16px;max-height:200px;object-fit:cover}
+.modal-inner{background:white;border:4px solid #000;box-shadow:8px 8px 0 #000;padding:22px;width:100%;max-width:400px;max-height:85vh;overflow:auto;text-align:center}
+.modal-inner img{width:100%;border:3px solid #000;max-height:200px;object-fit:cover}
 </style>
 </head>
 <body>
 
 <div class="top" id="homeTop">
-  <div class="mirror"><div><b>dearest</b><span>SOFT LIFE</span><small>✨🎀✨</small></div></div>
-  <h1>Hello, dearest. 🎀</h1>
+  <div class="logo-box"><b>dearest*</b><span>SOFT LIFE CLUB</span></div>
+  <h1>HELLO, DEAREST.</h1>
   <p class="sub">Dream it. Do it. Prove it. Sell it.</p>
-  <div class="pill">✨ Today is a soft day to start • 🌸 You are doing amazing</div>
+  <div class="pill">✦ NEO-BRUTALISM EDITION ✦</div>
 </div>
 
 <div class="grid" id="homeGrid">
-  <div class="card" onclick="openSec('vision')"><div class="emoji">✨</div><h3>My Vision Board</h3><p>Tap a picture to add it to your board. Now inspiring!</p><p style="margin-top:10px"><b>Open →</b></p></div>
-  <div class="card" onclick="openSec('streak')"><div class="emoji">🔥</div><h3>My Streak</h3><p>1 soft habit daily. Locks till tomorrow.</p><p style="margin-top:10px"><b id="streakPreview">0 day streak →</b></p></div>
-  <div class="card" onclick="openSec('real')"><div class="emoji">📸</div><h3>Real Moment</h3><p>Snap it now OR upload. Your choice.</p><p style="margin-top:10px"><b>Post →</b></p></div>
-  <div class="card" onclick="openSec('shop')"><div class="emoji">🎨</div><h3>Make & Sell</h3><p>Tap a product to see what's inside.</p><p style="margin-top:10px"><b>Shop →</b></p></div>
+  <div class="card" onclick="openSec('vision')"><div class="emoji">✨</div><h3>MY VISION BOARD</h3><p>Tap a picture. Make it yours. Loud dreams only.</p><p style="margin-top:10px"><b>OPEN →</b></p></div>
+  <div class="card" onclick="openSec('streak')"><div class="emoji">🔥</div><h3>MY STREAK</h3><p>1 habit daily. Locks till tomorrow.</p><p style="margin-top:10px"><b id="streakPreview">0 day streak →</b></p></div>
+  <div class="card" onclick="openSec('real')"><div class="emoji">📸</div><h3>REAL MOMENT</h3><p>Snap it now OR upload. No filter.</p><p style="margin-top:10px"><b>POST →</b></p></div>
+  <div class="card" onclick="openSec('shop')"><div class="emoji">🎨</div><h3>MAKE & SELL</h3><p>Tap any product to see WHAT'S INSIDE.</p><p style="margin-top:10px"><b>SHOP →</b></p></div>
 </div>
 
-<!-- VISION -->
 <div class="section" id="vision">
-  <button class="back" onclick="goHome()">← Back to Home</button>
-  <div class="box"><h2>✨ My Vision Board</h2><p class="small">Tap any inspiring picture below to add it to YOUR board. Or type your own dream.</p>
-  <div class="inspire-grid" id="inspireGrid"></div>
-  <p class="small" style="margin-top:14px"><b>Your Board:</b></p>
-  <input id="dreamInput" placeholder="e.g. My dream room with pink lights">
-  <button onclick="addDream()">Add My Own Dream 💗</button>
-  <div id="visionList"></div></div>
+  <button class="back" onclick="goHome()">← BACK</button>
+  <div class="box"><h2>✨ MY VISION BOARD</h2><p class="small">Tap any picture to add it to YOUR board.</p><div class="inspire-grid" id="inspireGrid"></div><input id="dreamInput" placeholder="Or type your own dream..."><button onclick="addDream()">ADD MY DREAM 💗</button><div id="visionList"></div></div>
 </div>
 
-<!-- STREAK - UNTOUCHED -->
 <div class="section" id="streak">
-  <button class="back" onclick="goHome()">← Back to Home</button>
-  <div class="box"><h2>🔥 My Streak</h2><p class="small">You said you like this one — so I kept it exactly the same.</p>
-  <div class="streak-big" id="streakBig">🔥 0</div><p style="text-align:center"><b id="streakText">Start today, dearest.</b></p>
-  <input id="habitInput" placeholder="Your habit: e.g. Drink water, Journal">
-  <button class="sage" id="checkBtn" onclick="checkIn()">✓ I Did It Today</button>
-  <div class="timer" id="timerBox">⏰ Next check-in unlocks tomorrow</div>
-  <h3 style="margin-top:18px">🎵 My Playlists</h3><div id="playlistArea"></div></div>
+  <button class="back" onclick="goHome()">← BACK</button>
+  <div class="box"><h2>🔥 MY STREAK</h2><p class="small">You said you like this — kept it exactly the same.</p><div class="streak-big" id="streakBig">🔥 0</div><p style="text-align:center"><b id="streakText">Start today, dearest.</b></p><input id="habitInput" placeholder="Your habit"><button class="green" id="checkBtn" onclick="checkIn()">✓ I DID IT TODAY</button><div class="timer" id="timerBox"></div><h3 style="margin-top:18px">🎵 MY PLAYLISTS</h3><div id="playlistArea"></div></div>
 </div>
 
-<!-- REAL -->
 <div class="section" id="real">
-  <button class="back" onclick="goHome()">← Back to Home</button>
-  <div class="box"><h2>📸 Real Moment</h2><p class="small">Some girls want to SNAP, some want to UPLOAD. Now you can do both.</p>
-  <textarea id="momentInput" placeholder="What was your soft moment today?"></textarea>
-  <button class="gold" onclick="document.getElementById('cameraInput').click()">📸 Snap It Now — Open Camera</button>
-  <input type="file" id="cameraInput" accept="image/*" capture="environment" style="display:none">
-  <button class="pink" style="margin-top:8px" onclick="document.getElementById('momentPhoto').click()">🖼️ Upload From Gallery</button>
-  <input type="file" id="momentPhoto" accept="image/*" style="display:none">
-  <img id="photoPreview" style="display:none;width:100%;border-radius:14px;margin-top:10px;max-height:240px;object-fit:cover">
-  <button style="margin-top:10px" onclick="postMoment()">Post My Real Moment 📸</button>
-  <div id="momentList"></div></div>
+  <button class="back" onclick="goHome()">← BACK</button>
+  <div class="box"><h2>📸 REAL MOMENT</h2><p class="small">Snap OR Upload — your choice.</p><textarea id="momentInput" placeholder="What was your soft moment?"></textarea><button class="pink" onclick="document.getElementById('cameraInput').click()">📸 SNAP IT NOW</button><input type="file" id="cameraInput" accept="image/*" capture="environment" style="display:none"><button class="gold" style="margin-top:8px" onclick="document.getElementById('momentPhoto').click()">🖼️ UPLOAD FROM GALLERY</button><input type="file" id="momentPhoto" accept="image/*" style="display:none"><img id="photoPreview" style="display:none;width:100%;border:3px solid #000;margin-top:10px;max-height:240px;object-fit:cover"><button style="margin-top:10px" onclick="postMoment()">POST MY MOMENT 📸</button><div id="momentList"></div></div>
 </div>
 
-<!-- SHOP -->
 <div class="section" id="shop">
-  <button class="back" onclick="goHome()">← Back to Home</button>
-  <div class="box"><h2>🎨 Make & Sell</h2><p class="small">Tap ANY product — it will bang out and show you what's inside, preview, and how to buy.</p>
-  <div id="shopList"></div>
-  <hr style="border:1px dashed #F7D6D0;margin:18px 0">
-  <h3>Sell Yours — So Buyers Understand</h3><p class="small">Now you must add: Name + Price + What's Inside + Photo. So buyers know what they pay for.</p>
-  <input id="sellInput" placeholder="Product name e.g. My study template">
-  <input id="sellPrice" placeholder="Price e.g. 1500" type="number">
-  <textarea id="sellDesc" placeholder="What's inside? e.g. 5 pages, pink planner, printable..."></textarea>
-  <button class="pink" onclick="document.getElementById('sellPhoto').click()">📷 Add Product Photo</button>
-  <input type="file" id="sellPhoto" accept="image/*" style="display:none">
-  <img id="sellPreview" style="display:none;width:100%;border-radius:14px;margin-top:8px;max-height:180px;object-fit:cover">
-  <button class="gold" style="margin-top:10px" onclick="sellItem()">+ List My Item For Sale</button>
-  <p class="small" id="sellMsg"></p></div>
+  <button class="back" onclick="goHome()">← BACK</button>
+  <div class="box"><h2>🎨 MAKE & SELL</h2><p class="small">Tap ANY product — it BANGS OUT with What's Inside.</p><div id="shopList"></div><hr style="border:2px dashed #000;margin:18px 0"><h3>SELL YOURS</h3><input id="sellInput" placeholder="Product name"><input id="sellPrice" placeholder="Price e.g. 1500" type="number"><textarea id="sellDesc" placeholder="What's inside?"></textarea><button class="gold" onclick="sellItem()">+ LIST MY ITEM</button><p class="small" id="sellMsg"></p></div>
 </div>
 
-<!-- MODALS -->
-<div class="modal" id="dreamModal" onclick="if(event.target==this) closeModal('dreamModal')"><div class="modal-inner"><div style="font-size:40px">🎀</div><h2 id="modalDreamText"></h2><p class="small">This is your dream, dearest.</p><button onclick="closeModal('dreamModal')">Close 💗</button><button style="background:#ffeded;color:#4A2C2A;margin-top:8px" onclick="deleteDream()">🗑 Delete</button></div></div>
-<div class="modal" id="productModal" onclick="if(event.target==this) closeModal('productModal')"><div class="modal-inner"><img id="prodImg"><h2 id="prodTitle"></h2><p id="prodDesc" style="text-align:left;font-size:14px;line-height:1.6"></p><p id="prodPrice" style="font-size:20px;font-weight:bold"></p><button class="gold" onclick="buyProduct()">💳 Buy Now — Pay With Transfer</button><p class="small" style="margin-top:10px">How others see it: They see your photo, your description, your price, and your name. No confusion.</p><button onclick="closeModal('productModal')">Close</button></div></div>
+<div class="modal" id="dreamModal" onclick="if(event.target==this) closeModal('dreamModal')"><div class="modal-inner"><div style="font-size:40px">🎀</div><h2 id="modalDreamText"></h2><button onclick="closeModal('dreamModal')">CLOSE 💗</button></div></div>
+<div class="modal" id="productModal" onclick="if(event.target==this) closeModal('productModal')"><div class="modal-inner"><img id="prodImg"><h2 id="prodTitle"></h2><p id="prodDesc" style="text-align:left;font-size:14px;line-height:1.6"></p><p id="prodPrice" style="font-size:20px;font-weight:900"></p><button class="gold" onclick="buyProduct()">💳 BUY NOW</button><button onclick="closeModal('productModal')">CLOSE</button></div></div>
 
 <script>
-let dreams = JSON.parse(localStorage.getItem('dearest_dreams_v2')||'[]');
-let streak = parseInt(localStorage.getItem('dearest_streak_v2')||'0');
-let lastDate = localStorage.getItem('dearest_lastDate')||'';
-let moments = JSON.parse(localStorage.getItem('dearest_moments_v2')||'[]');
-let myItems = JSON.parse(localStorage.getItem('dearest_shop_v2')||'[]');
-let currentDreamIndex=-1, tempPhoto='', sellPhotoTemp='';
+let dreams=JSON.parse(localStorage.getItem('dearest_dreams_v2')||'[]');
+let streak=parseInt(localStorage.getItem('dearest_streak_v2')||'0');
+let lastDate=localStorage.getItem('dearest_lastDate')||'';
+let moments=JSON.parse(localStorage.getItem('dearest_moments_v2')||'[]');
+let myItems=JSON.parse(localStorage.getItem('dearest_shop_v2')||'[]');
+let tempPhoto='', currentProduct=null, currentDreamIndex=-1;
 let inspires=[
  {t:"Dream Room", q:"I am creating my soft, pink, peaceful room", img:"https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400"},
- {t:"Soft Study Girl", q:"I study softly and get A+ with peace", img:"https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400"},
+ {t:"Study Girl", q:"I study softly and get A+ with peace", img:"https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400"},
  {t:"Self Love", q:"I love myself loudly and softly", img:"https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=400"},
- {t:"My Business", q:"My small business is growing every day", img:"https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400"},
- {t:"Travel Soft Life", q:"I will travel and see beautiful places", img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400"},
- {t:"Healthy & Glowing", q:"I drink water, glow, and feel good", img:"https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400"},
+ {t:"My Business", q:"My small business is growing", img:"https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400"},
 ];
 let defaultProducts=[
- {name:"Soft Girl Wallpaper Pack", price:1000, desc:"What's Inside:\n• 10 HD pink wallpapers\n• 2 lock screens + 2 home screens\n• Instant download\nPerfect for your phone glow-up.", img:"https://images.unsplash.com/photo-1517842645767-c639042777db?w=400"},
- {name:"7-Day Soft Planner", price:1500, desc:"What's Inside:\n• 7 days of planner pages\n• Water + habit tracker\n• Journal prompts\n• Printable PDF", img:"https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400"},
- {name:"Vision Board Template", price:2000, desc:"What's Inside:\n• Canva-ready template\n• 6 layouts\n• 30+ stickers\n• How to use video", img:"https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?w=400"},
+ {name:"Soft Girl Wallpaper Pack", price:1000, desc:"What's Inside: 10 HD wallpapers + 2 lock screens. Instant download.", img:"https://images.unsplash.com/photo-1517842645767-c639042777db?w=400"},
+ {name:"7-Day Soft Planner", price:1500, desc:"What's Inside: 7 planner pages + habit tracker + journal prompts. Printable PDF.", img:"https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=400"},
+ {name:"Vision Board Template", price:2000, desc:"What's Inside: Canva template + 6 layouts + 30 stickers.", img:"https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?w=400"},
 ];
-let currentProduct=null;
 function todayStr(){return new Date().toDateString()}
 function openSec(id){document.getElementById('homeGrid').style.display='none';document.getElementById('homeTop').style.display='none';document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0);renderAll()}
 function goHome(){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById('homeGrid').style.display='grid';document.getElementById('homeTop').style.display='block';renderAll()}
 function addDream(v){let val=v||document.getElementById('dreamInput').value.trim();if(!val)return alert('Type your dream');dreams.unshift(val);localStorage.setItem('dearest_dreams_v2',JSON.stringify(dreams));document.getElementById('dreamInput').value='';renderAll()}
 function openDream(i){currentDreamIndex=i;document.getElementById('modalDreamText').innerText=dreams[i];document.getElementById('dreamModal').classList.add('open')}
 function closeModal(id){document.getElementById(id).classList.remove('open')}
-function deleteDream(){if(currentDreamIndex>=0){dreams.splice(currentDreamIndex,1);localStorage.setItem('dearest_dreams_v2',JSON.stringify(dreams));closeModal('dreamModal');renderAll()}}
-function checkIn(){if(lastDate===todayStr())return alert('Already checked in today!');let h=document.getElementById('habitInput').value.trim()||'my soft habit';streak++;lastDate=todayStr();localStorage.setItem('dearest_streak_v2',streak);localStorage.setItem('dearest_lastDate',lastDate);document.getElementById('streakText').innerText='You did "'+h+'" today. Proud of you.';renderAll()}
-function postMoment(){let v=document.getElementById('momentInput').value.trim();if(!v&&!tempPhoto)return alert('Write or snap something');moments.unshift({text:v,photo:tempPhoto,time:new Date().toLocaleDateString()});localStorage.setItem('dearest_moments_v2',JSON.stringify(moments));document.getElementById('momentInput').value='';tempPhoto='';document.getElementById('photoPreview').style.display='none';renderAll()}
-function handlePhoto(file){if(!file)return;let r=new FileReader();r.onload=function(ev){tempPhoto=ev.target.result;let img=document.getElementById('photoPreview');img.src=tempPhoto;img.style.display='block'};r.readAsDataURL(file)}
+function checkIn(){if(lastDate===todayStr())return alert('Already done today!');let h=document.getElementById('habitInput').value.trim()||'my soft habit';streak++;lastDate=todayStr();localStorage.setItem('dearest_streak_v2',streak);localStorage.setItem('dearest_lastDate',lastDate);document.getElementById('streakText').innerText='You did "'+h+'" today.';renderAll()}
+function postMoment(){let v=document.getElementById('momentInput').value.trim();if(!v&&!tempPhoto)return alert('Write or snap');moments.unshift({text:v,photo:tempPhoto,time:new Date().toLocaleDateString()});localStorage.setItem('dearest_moments_v2',JSON.stringify(moments));document.getElementById('momentInput').value='';tempPhoto='';document.getElementById('photoPreview').style.display='none';renderAll()}
+function handlePhoto(f){if(!f)return;let r=new FileReader();r.onload=function(ev){tempPhoto=ev.target.result;let img=document.getElementById('photoPreview');img.src=tempPhoto;img.style.display='block'};r.readAsDataURL(f)}
 document.getElementById('momentPhoto').addEventListener('change',e=>handlePhoto(e.target.files[0]));
 document.getElementById('cameraInput').addEventListener('change',e=>handlePhoto(e.target.files[0]));
-document.getElementById('sellPhoto').addEventListener('change',e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=function(ev){sellPhotoTemp=ev.target.result;let img=document.getElementById('sellPreview');img.src=sellPhotoTemp;img.style.display='block'};r.readAsDataURL(f)});
-function sellItem(){let v=document.getElementById('sellInput').value.trim();let p=document.getElementById('sellPrice').value.trim()||'1000';let d=document.getElementById('sellDesc').value.trim()||'No description yet. Ask seller for details.';if(!v)return alert('What do you want to sell?');myItems.unshift({name:v,price:p,desc:d,img:sellPhotoTemp||'https://images.unsplash.com/photo-1517842645767-c639042777db?w=400'});localStorage.setItem('dearest_shop_v2',JSON.stringify(myItems));document.getElementById('sellMsg').innerText='✅ Listed! Buyers will now see your photo + description.';document.getElementById('sellInput').value='';document.getElementById('sellPrice').value='';document.getElementById('sellDesc').value='';sellPhotoTemp='';document.getElementById('sellPreview').style.display='none';renderAll()}
+function sellItem(){let v=document.getElementById('sellInput').value.trim();let p=document.getElementById('sellPrice').value.trim()||'1000';let d=document.getElementById('sellDesc').value.trim()||'Ask seller for details.';if(!v)return alert('What do you want to sell?');myItems.unshift({name:v,price:p,desc:d,img:"https://images.unsplash.com/photo-1517842645767-c639042777db?w=400"});localStorage.setItem('dearest_shop_v2',JSON.stringify(myItems));document.getElementById('sellMsg').innerText='✅ Listed!';document.getElementById('sellInput').value='';document.getElementById('sellPrice').value='';document.getElementById('sellDesc').value='';renderAll()}
 function openProduct(prod){currentProduct=prod;document.getElementById('prodImg').src=prod.img;document.getElementById('prodTitle').innerText=prod.name;document.getElementById('prodDesc').innerText=prod.desc;document.getElementById('prodPrice').innerText='₦'+prod.price;document.getElementById('productModal').classList.add('open')}
-function buyProduct(){alert('To buy "'+currentProduct.name+'" for ₦'+currentProduct.price+':\n\n1. Send transfer to seller\n2. Send screenshot on WhatsApp\n3. Seller sends you the file.\n\nThis is how DEAREST shop works for now, dearest.');}
-function updateTimer(){let now=new Date();let midnight=new Date();midnight.setHours(24,0,0,0);let diff=midnight-now;let h=Math.floor(diff/3600000),m=Math.floor((diff%3600000)/60000),s=Math.floor((diff%60000)/1000);let locked=lastDate===todayStr();document.getElementById('timerBox').innerText=locked?'🔒 Locked till tomorrow • Unlocks in '+h+'h '+m+'m '+s+'s':'✅ Unlocked! You can check in today.';document.getElementById('checkBtn').disabled=locked;document.getElementById('checkBtn').innerText=locked?'✓ Already Done Today — Locked 🔒':'✓ I Did It Today'}
+function buyProduct(){alert('To buy '+currentProduct.name+' for ₦'+currentProduct.price+': Send transfer + screenshot on WhatsApp. Seller sends file.')}
+function updateTimer(){let now=new Date();let mid=new Date();mid.setHours(24,0,0,0);let diff=mid-now;let h=Math.floor(diff/3600000),m=Math.floor((diff%3600000)/60000),s=Math.floor((diff%60000)/1000);let locked=lastDate===todayStr();document.getElementById('timerBox').innerText=locked?'🔒 LOCKED • Unlocks in '+h+'h '+m+'m '+s+'s':'✅ UNLOCKED! Check in today.';document.getElementById('checkBtn').disabled=locked;document.getElementById('checkBtn').innerText=locked?'✓ ALREADY DONE — LOCKED':'✓ I DID IT TODAY'}
 setInterval(updateTimer,1000);
 function renderAll(){
  document.getElementById('streakPreview').innerText=streak+' day streak →';
  document.getElementById('streakBig').innerText='🔥 '+streak;
- document.getElementById('inspireGrid').innerHTML=inspires.map((it,i)=>'<div class="inspire-card" onclick="addDream(\''+it.q+'\')"><img src="'+it.img+'"><div>✨ '+it.t+'<br><span style="font-weight:normal;font-size:11px">Tap to add</span></div></div>').join('');
- document.getElementById('visionList').innerHTML=dreams.length?dreams.map((d,i)=>'<div class="dream-card" onclick="openDream('+i+')"><span>✨</span><b>'+d+'</b><span class="small">Tap to open big</span></div>').join(''):'<p class="small">Tap a picture above to start your inspiring board.</p>';
- let p='';
- if(streak>=3)p+='<div class="playlist"><b>🎵 SOFT MORNING — Unlocked</b><a href="https://www.youtube.com/results?search_query=soft+morning+playlist" target="_blank">▶ Play on YouTube</a></div>';else p+='<div class="playlist"><b>🔒 SOFT MORNING — Locked</b><span class="small"> Need 3-day streak. You have '+streak+'</span></div>';
- if(streak>=7)p+='<div class="playlist"><b>🎵 MAIN CHARACTER — Unlocked</b><a href="https://www.youtube.com/results?search_query=main+character+playlist" target="_blank">▶ Play on YouTube</a></div>';else p+='<div class="playlist"><b>🔒 MAIN CHARACTER — Locked</b><span class="small"> Need 7-day streak. You have '+streak+'</span></div>';
- if(streak>=21)p+='<div class="playlist"><b>🎵 THAT GIRL — Unlocked</b><a href="https://www.youtube.com/results?search_query=that+girl+playlist" target="_blank">▶ Play on YouTube</a></div>';else p+='<div class="playlist"><b>🔒 THAT GIRL — Locked</b><span class="small"> Need 21-day streak. You have '+streak+'</span></div>';
+ document.getElementById('inspireGrid').innerHTML=inspires.map(it=>'<div class="inspire-card" onclick="addDream(\''+it.q+'\')"><img src="'+it.img+'"><div>'+it.t+' — TAP TO ADD</div></div>').join('');
+ document.getElementById('visionList').innerHTML=dreams.length?dreams.map((d,i)=>'<div class="dream-card" onclick="openDream('+i+')"><b>'+d+'</b></div>').join(''):'<p class="small">Tap a picture above.</p>';
+ let p=''; if(streak>=3)p+='<div class="playlist"><b>🎵 SOFT MORNING — UNLOCKED</b><a href="https://www.youtube.com/results?search_query=soft+morning+playlist" target="_blank">▶ PLAY ON YOUTUBE</a></div>'; else p+='<div class="playlist"><b>🔒 SOFT MORNING — LOCKED</b><span class="small"> Need 3 days. You have '+streak+'</span></div>';
+ if(streak>=7)p+='<div class="playlist"><b>🎵 MAIN CHARACTER — UNLOCKED</b><a href="https://www.youtube.com/results?search_query=main+character+playlist" target="_blank">▶ PLAY</a></div>'; else p+='<div class="playlist"><b>🔒 MAIN CHARACTER — LOCKED</b></div>';
+ if(streak>=21)p+='<div class="playlist"><b>🎵 THAT GIRL — UNLOCKED</b><a href="https://www.youtube.com/results?search_query=that+girl+playlist" target="_blank">▶ PLAY</a></div>'; else p+='<div class="playlist"><b>🔒 THAT GIRL — LOCKED</b></div>';
  document.getElementById('playlistArea').innerHTML=p;
  document.getElementById('momentList').innerHTML=moments.map(m=>'<div class="moment-card"><b>📸 '+m.time+'</b><div>'+(m.text||'')+'</div>'+(m.photo?'<img src="'+m.photo+'">':'')+'</div>').join('');
  let all=[...myItems,...defaultProducts];
- document.getElementById('shopList').innerHTML=all.map((it,idx)=>'<div class="shop-item" onclick=\'openProduct('+JSON.stringify(it).replace(/"/g,"&quot;")+')\'><div class="icon"><img src="'+it.img+'"></div><div class="info"><b>'+it.name+'</b><span class="small">Tap to see what is inside →</span></div><div class="price">₦'+it.price+'</div></div>').join('');
+ document.getElementById('shopList').innerHTML=all.map(it=>'<div class="shop-item" onclick=\'openProduct('+JSON.stringify(it).replace(/"/g,"&quot;")+')\'><div class="icon"><img src="'+it.img+'"></div><div class="info"><b>'+it.name+'</b><span class="small">Tap to see inside →</span></div><div class="price">₦'+it.price+'</div></div>').join('');
  updateTimer();
 }
 renderAll();
