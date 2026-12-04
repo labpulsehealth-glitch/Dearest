@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEAREST — Your Soft Life</title>
+<style>
+  *{box-sizing:border-box;font-family:Georgia, 'Times New Roman', serif}
+  body{margin:0;background:#FFF8F0;color:#4A2C2A}
+  .top{padding:22px 18px 10px;text-align:center}
+  .mirror{width:110px;height:140px;border:4px solid #D4A95C;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;background:#F7D6D0;position:relative;box-shadow:0 10px 30px rgba(212,169,92,.25)}
+  .mirror:before{content:"🎀";position:absolute;top:-18px;font-size:28px}
+  .mirror b{font-size:19px;letter-spacing:1px}
+  .mirror span{display:block;font-size:9px;letter-spacing:3px;margin-top:4px;color:#4A2C2A}
+  h1{font-size:28px;margin:14px 0 4px}
+  .sub{color:#8a6a66;font-size:14px;margin:0}
+  .pill{display:inline-block;background:#F7D6D0;padding:6px 12px;border-radius:999px;font-size:12px;margin-top:10px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
+  .card{background:white;border-radius:22px;padding:18px 14px;text-align:left;cursor:pointer;border:1px solid #F7D6D0;box-shadow:0 4px 16px rgba(0,0,0,.04)}
+  .card:hover{transform:translateY(-2px)}
+  .card .emoji{font-size:28px}
+  .card h3{margin:8px 0 4px;font-size:16px}
+  .card p{margin:0;font-size:12px;color:#8a6a66;line-height:1.4}
+  .section{display:none;padding:0 16px 24px}
+  .section.active{display:block}
+  .box{background:white;border-radius:22px;padding:18px;border:1px solid #F7D6D0}
+  input,textarea{width:100%;padding:12px;border-radius:14px;border:1px solid #E8D5CF;margin:8px 0;outline:none;font-size:14px;background:#FFF8F0}
+  button{width:100%;padding:13px;border:none;border-radius:999px;background:#4A2C2A;color:white;font-weight:bold;cursor:pointer;font-size:14px}
+  button.gold{background:#D4A95C;color:#4A2C2A}
+  button.sage{background:#A8B8A0;color:white}
+  .back{background:none;color:#4A2C2A;width:auto;padding:0;text-align:left;font-size:13px}
+  .vision-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px}
+  .vision-grid div{border-radius:14px;overflow:hidden;height:90px;display:flex;align-items:center;justify-content:center;font-size:22px;background:#F7D6D0}
+  .streak-big{font-size:52px;text-align:center;margin:6px 0}
+  .shop-item{display:flex;gap:10px;background:#FFF8F0;padding:10px;border-radius:16px;margin:8px 0;align-items:center}
+  .shop-item div{width:52px;height:52px;border-radius:12px;background:#F7D6D0;display:flex;align-items:center;justify-content:center;font-size:24px}
+  .small{font-size:12px;color:#8a6a66}
+</style>
+</head>
+<body>
+
+<div class="top" id="homeTop">
+  <div class="mirror"><div><b>dearest</b><span>SOFT LIFE</span></div></div>
+  <h1>Hello, dearest.</h1>
+  <p class="sub">Dream it. Do it. Prove it. Sell it.</p>
+  <div class="pill">✨ Today is a soft day to start</div>
+</div>
+
+<!-- HOME GRID -->
+<div class="grid" id="homeGrid">
+  <div class="card" onclick="openSec('vision')"><div class="emoji">✨</div><h3>My Vision Board</h3><p>Pin your dream life. Save it as wallpaper.</p><p style="margin-top:8px"><b>Open →</b></p></div>
+  <div class="card" onclick="openSec('streak')"><div class="emoji">🔥</div><h3>My Streak</h3><p>1 soft habit daily. Don't break the flame.</p><p style="margin-top:8px"><b id="streakPreview">0 day streak →</b></p></div>
+  <div class="card" onclick="openSec('real')"><div class="emoji">📸</div><h3>Real Moment</h3><p>Show your real soft moment today. No filter.</p><p style="margin-top:8px"><b>Post →</b></p></div>
+  <div class="card" onclick="openSec('shop')"><div class="emoji">🎨</div><h3>Make & Sell</h3><p>Design templates. Sell for ₦1,000 - ₦2,000.</p><p style="margin-top:8px"><b>Shop →</b></p></div>
+</div>
+
+<!-- VISION -->
+<div class="section" id="vision">
+  <button class="back" onclick="goHome()">← Back</button>
+  <div class="box"><h2>✨ My Vision Board</h2><p class="small">Type a dream, tap Add. Tap a dream to make it your wallpaper vibe.</p>
+  <input id="dreamInput" placeholder="e.g. My dream room, A+ in all subjects, My own business">
+  <button onclick="addDream()">Add To My Board</button>
+  <div class="vision-grid" id="visionGrid"></div>
+  <p class="small" id="visionCount"></p></div>
+</div>
+
+<!-- STREAK -->
+<div class="section" id="streak">
+  <button class="back" onclick="goHome()">← Back</button>
+  <div class="box"><h2>🔥 My Streak</h2><p class="small">Did you do your 1 soft habit today?</p>
+  <div class="streak-big" id="streakBig">🔥 0</div><p style="text-align:center"><b id="streakText">Start today, dearest.</b></p>
+  <p class="small">Your habit:</p><input id="habitInput" placeholder="e.g. Drink water, Read 1 page, Journal">
+  <button class="sage" onclick="checkIn()">✓ I Did It Today</button>
+  <button class="gold" style="margin-top:8px" onclick="unlockPlaylist()">🎵 Unlock My Playlist</button>
+  <p class="small" id="playlistMsg"></p></div>
+</div>
+
+<!-- REAL MOMENT -->
+<div class="section" id="real">
+  <button class="back" onclick="goHome()">← Back</button>
+  <div class="box"><h2>📸 Real Moment</h2><p class="small">6pm check: Show your real soft moment. No filter needed.</p>
+  <textarea id="momentInput" placeholder="What was your soft moment today? e.g. I made tea and sat by my window..."></textarea>
+  <button onclick="postMoment()">Post My Real Moment</button>
+  <div id="momentList"></div></div>
+</div>
+
+<!-- SHOP -->
+<div class="section" id="shop">
+  <button class="back" onclick="goHome()">← Back</button>
+  <div class="box"><h2>🎨 Make & Sell</h2><p class="small">Your Design Studio + Shop. Buy templates or sell yours.</p>
+  <div class="shop-item"><div>🌸</div><div><b>Soft Girl Wallpaper Pack</b><br><span class="small">10 wallpapers • By DEAREST</span></div><b>₦1,000</b></div>
+  <div class="shop-item"><div>📓</div><div><b>7-Day Soft Planner</b><br><span class="small">Printable • Bestseller</span></div><b>₦1,500</b></div>
+  <div class="shop-item"><div>🧸</div><div><b>Vision Board Template</b><br><span class="small">Canva-ready</span></div><b>₦2,000</b></div>
+  <input id="sellInput" placeholder="What do you want to sell? e.g. My study template">
+  <button class="gold" onclick="sellItem()">+ List My Item For Sale</button>
+  <p class="small" id="sellMsg"></p></div>
+</div>
+
+<script>
+let dreams = JSON.parse(localStorage.getItem('dearest_dreams')||'[]');
+let streak = parseInt(localStorage.getItem('dearest_streak')||'0');
+let moments = JSON.parse(localStorage.getItem('dearest_moments')||'[]');
+let emojis = ['🌸','✨','🎀','🧸','🌷','💗','🍵','📖'];
+function openSec(id){ document.getElementById('homeGrid').style.display='none'; document.getElementById('homeTop').style.display='none'; document.querySelectorAll('.section').forEach(s=>s.classList.remove('active')); document.getElementById(id).classList.add('active'); window.scrollTo(0,0); renderAll(); }
+function goHome(){ document.querySelectorAll('.section').forEach(s=>s.classList.remove('active')); document.getElementById('homeGrid').style.display='grid'; document.getElementById('homeTop').style.display='block'; renderAll(); }
+function addDream(){ let v=document.getElementById('dreamInput').value.trim(); if(!v) return alert('Type your dream first, dearest'); dreams.push(v); localStorage.setItem('dearest_dreams',JSON.stringify(dreams)); document.getElementById('dreamInput').value=''; renderAll(); }
+function checkIn(){ let h=document.getElementById('habitInput').value.trim()||'my soft habit'; streak++; localStorage.setItem('dearest_streak',streak); document.getElementById('streakText').innerText='You did "'+h+'" today. Proud of you.'; renderAll(); }
+function unlockPlaylist(){ let msg = streak>=7 ? '🎵 Unlocked: MAIN CHARACTER playlist — you earned it!' : streak>=3 ? '🎵 Unlocked: SOFT MORNING playlist — keep going to 7 days!' : '🔒 Keep your streak to 3 days to unlock your first playlist. You are at '+streak+' days.'; document.getElementById('playlistMsg').innerText=msg; }
+function postMoment(){ let v=document.getElementById('momentInput').value.trim(); if(!v) return alert('Tell us your moment'); moments.unshift(v); localStorage.setItem('dearest_moments',JSON.stringify(moments)); document.getElementById('momentInput').value=''; renderAll(); }
+function sellItem(){ let v=document.getElementById('sellInput').value.trim(); if(!v) return alert('What do you want to sell?'); document.getElementById('sellMsg').innerText='✅ Listed! "'+v+'" is now in the shop. You will get ₦ when someone buys it.'; document.getElementById('sellInput').value=''; }
+function renderAll(){
+  document.getElementById('streakPreview').innerText = streak+' day streak →';
+  document.getElementById('streakBig').innerText = '🔥 '+streak;
+  document.getElementById('visionGrid').innerHTML = dreams.map((d,i)=>'<div title="'+d+'">'+emojis[i%emojis.length]+'</div>').join('') || '<p class="small">No dreams yet. Add your first one.</p>';
+  document.getElementById('visionCount').innerText = dreams.length ? 'You have '+dreams.length+' dreams pinned. Tap Add to add more.' : '';
+  document.getElementById('momentList').innerHTML = moments.map(m=>'<div style="background:#FFF8F0;padding:12px;border-radius:14px;margin-top:10px;font-size:13px">📸 '+m+'</div>').join('');
+}
+renderAll();
+</script>
+</body>
+</html>
